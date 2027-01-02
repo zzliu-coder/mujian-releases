@@ -1,0 +1,33 @@
+{
+  "version": "0.9.4",
+  "notes": "幕间 v0.9.4 跨端正式版：macOS ad-hoc 整包签名与发布签名门禁（修复下载后「已损坏」）",
+  "pub_date": "2027-01-02T04:32:46Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://modelscope.cn/models/zzliucoder/mujian-releases/resolve/master/Mujian-v0.9.4-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOFQxUHQxUjNUNTNtcnVpZkJyVUV4ZGRuUmg4Q0tFQlhPVUFndVVFSCs5TjM0NlBKWlNZb0svQ2R2cUpZSGRJbjBSdDRmSFgwaGZNelUvZGdZWGh3TEVjdlJmRyswYWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY0MjI2CWZpbGU65bmV6Ze0XzAuOS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuNAppUURPRzRPUXpNczcwQ0VYQlBRdzhhRTU3OTBpZ21JZk8vYXZrUUdJeUZZSDMydUNubVE4bDhEYzFzam42Si84WDhwN1NKU2luVkN0TytMZ05TSzlDZz09Cg=="
+    },
+    "windows-x86_64-nsis": {
+      "url": "https://modelscope.cn/models/zzliucoder/mujian-releases/resolve/master/Mujian-v0.9.4-windows-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOFQxUHQxUjNUNTNtcnVpZkJyVUV4ZGRuUmg4Q0tFQlhPVUFndVVFSCs5TjM0NlBKWlNZb0svQ2R2cUpZSGRJbjBSdDRmSFgwaGZNelUvZGdZWGh3TEVjdlJmRyswYWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY0MjI2CWZpbGU65bmV6Ze0XzAuOS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuNAppUURPRzRPUXpNczcwQ0VYQlBRdzhhRTU3OTBpZ21JZk8vYXZrUUdJeUZZSDMydUNubVE4bDhEYzFzam42Si84WDhwN1NKU2luVkN0TytMZ05TSzlDZz09Cg=="
+    },
+    "darwin-aarch64": {
+      "url": "https://modelscope.cn/models/zzliucoder/mujian-releases/resolve/master/Mujian-v0.9.4-macos-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOFQxUHQxUjNUNTRkdTQwQmk4UU9SczRGOHZ1T1orMG9IOHhhd3FHMS9VQ3pib253K04vQUdrdC9MRWdqYzI4RVltdzcrZHRqWnB0RE5KVjhHSWZTekFWVC9lYnJMMFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODYzMzMwCWZpbGU65bmV6Ze0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjkuNAp2V0kvV3ZaUXdXVU52aTQ3Wit5eHErK1JQRy96eTNVa2w2R1RwdEgreTc2ekw3b0hZV3BmY25ORVFLc2tzZUhXUE9ZSXU2N2dQYzlGL082a2hMRE9DQT09Cg=="
+    },
+    "macos-aarch64": {
+      "url": "https://modelscope.cn/models/zzliucoder/mujian-releases/resolve/master/Mujian-v0.9.4-macos-arm64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSOFQxUHQxUjNUNTRkdTQwQmk4UU9SczRGOHZ1T1orMG9IOHhhd3FHMS9VQ3pib253K04vQUdrdC9MRWdqYzI4RVltdzcrZHRqWnB0RE5KVjhHSWZTekFWVC9lYnJMMFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODYzMzMwCWZpbGU65bmV6Ze0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjkuNAp2V0kvV3ZaUXdXVU52aTQ3Wit5eHErK1JQRy96eTNVa2w2R1RwdEgreTc2ekw3b0hZV3BmY25ORVFLc2tzZUhXUE9ZSXU2N2dQYzlGL082a2hMRE9DQT09Cg=="
+    },
+    "android-aarch64": {
+      "url": "https://modelscope.cn/models/zzliucoder/mujian-releases/resolve/master/Mujian-v0.9.4-android-arm64.apk",
+      "signature": "",
+      "sha256": "90a576ac142ed7d05bb4580ba8a23d33c3ebd9c01b008eea2cb82ad01035b956"
+    },
+    "android-armv7": {
+      "url": "https://modelscope.cn/models/zzliucoder/mujian-releases/resolve/master/Mujian-v0.9.4-android-armv7.apk",
+      "signature": "",
+      "sha256": "9b3d644b0ef67b123a375cda72872f95add21057fd0ad9b38384345201229b6a"
+    }
+  }
+}
